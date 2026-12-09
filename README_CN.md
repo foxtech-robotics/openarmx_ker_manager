@@ -104,13 +104,11 @@ KER Manager `1.0.0` 内置 KER M5 固件 `v3.3.0`。当官方发布更新的正�
 
 ## 📬 联系我们
 
+### FOXTECH
+
 | 联系方式 | 信息 |
-|---|---|
-| 公司 | 成都长数机器人有限公司（Chengdu Changshu Robot Co., Ltd.） |
-| 作者 | 张天赫（Zhang TianHe） |
-| 邮箱 | [openarmrobot@gmail.com](mailto:openarmrobot@gmail.com) |
-| 电话 / 微信 | +86-17746530375 |
-| 官方网站 | [https://openarmx.com/](https://openarmx.com/) |
-| 在线文档 | [http://docs.openarmx.com/](http://docs.openarmx.com/) |
-| 联系人 | 王先生 |
-| 地址 | 中国天津经济技术开发区西区新业八街 11 号华城机械厂 |
+|---------|------|
+| 📧 邮箱 | 844219958@qq.com |
+| 📱 电话/微信 | +86-15222800625 |
+| 📍 地址 | 天津市西青区・国家级自主创新示范区（华苑科技园） |
+| 👤 联系人 | 张先生 |

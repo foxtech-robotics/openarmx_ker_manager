@@ -103,14 +103,10 @@ Copyright © 2026 Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限�
 The software is provided “as is,” without warranty of any kind. Third-party components included in the distributed application remain subject to their respective licenses.
 
 ## 📬 Contact
-
+### FOXTECH
 | Contact | Information |
-|---|---|
-| Company | Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限公司) |
-| Author | Zhang Li (张力) |
-| Email | [openarmrobot@gmail.com](mailto:openarmrobot@gmail.com) |
-| Phone / WeChat | +86-17746530375 |
-| Website | [https://openarmx.com/](https://openarmx.com/) |
-| Documentation | [http://docs.openarmx.com/](http://docs.openarmx.com/) |
-| Contact person | Mr. Wang |
-| Address | Huacheng Machinery Plant, No. 11 Xinye 8th Street, West Area, Tianjin Economic-Technological Development Area, China |
+|---------|------|
+| 📧 Email | 844219958@qq.com |
+| 📱 Phone / WeChat | +86‑15222800625 |
+| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
+| 👤 Contact Person | Mr. Zhang |
